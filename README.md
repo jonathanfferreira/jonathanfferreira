@@ -14,6 +14,8 @@ I bring that experience in data, reliability and operational problem-solving int
 
 ## Selected projects
 
+[Read the project case summaries and technical context](./PROJECTS.md).
+
 | Project | What it does | Technologies used |
 | --- | --- | --- |
 | **XTAGE** | Event management SaaS: registrations, ticketing, checkout and QR check-in. | Next.js, React, Supabase, PostgreSQL, Vercel, Asaas |
